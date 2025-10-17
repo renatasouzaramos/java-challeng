@@ -24,6 +24,7 @@ public class EmployeeService {
 
     public List<EmployeeModel> listAll() {
         return repo.findAll();
+
     }
 
     public List<EmployeeDto> listFiltered(int minAge, double minSalary) {
